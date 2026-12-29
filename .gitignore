@@ -1,0 +1,14 @@
+# Cadence / EDA generated files
+*.log
+*.tmp
+*.swp
+*.bak
+*.asv
+*.trn
+*.raw
+*.psf/
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
